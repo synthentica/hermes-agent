@@ -1,9 +1,9 @@
 name: fledly
 title: Fledly
 repo: https://github.com/synthentica/fledly
-sha: a2f09483283d5083c93e8f70f5abe3563217e727
-version: "0.5.0"
-description: "Compare iPhone app ideas, research App Store keywords and competitors, track rankings, investigate download drops and choose a market for localization. Includes 19 skills and Fledly’s hosted MCP server (https://fledly.app/mcp). Some reports require a paid plan and connected data. Portable Agent Plugins v1 package (plugin.json, mcp.json and skills/). Each call goes to fledly.app under your Fledly account. The server supplies tools at runtime, outside the pinned commit. track_app, track_keywords, untrack_keyword, track_competitor, untrack_competitor, save_idea, save_my_profile and mark_tip_done change tracking, saved ideas, profile or tip status. test_idea_with_buyers starts a simulated buyer panel and uses one monthly panel credit. Other tools read data. Sign-in runs mcp-remote@0.15.2 through npx (Node.js 20+ and npm), opens a browser and a local callback port on first use, and stores OAuth tokens under ~/.mcp-auth. The package sends no telemetry."
+sha: 585dda9621a6a45881bb8b0d8ad7c67304f8a70d
+version: "0.5.1"
+description: "Compare iPhone app ideas, research App Store keywords and competitors, track rankings, investigate download drops and choose a market for localization. Includes 19 skills and Fledly’s hosted MCP server (https://fledly.app/mcp). Some reports require a paid plan and connected data. Portable Agent Plugins v1 package (plugin.json, mcp.json and skills/). Each call goes to fledly.app under your Fledly account. The server supplies tools at runtime, outside the pinned commit. track_app, track_keywords, untrack_keyword, track_competitor, untrack_competitor, save_idea, save_my_profile, mark_keyword and mark_tip_done change tracking, saved ideas, profile, keyword notes or tip status. test_idea_with_buyers starts a simulated buyer panel and uses one monthly panel credit. Other tools read data. Sign-in runs mcp-remote@0.15.2 through npx (Node.js 20+ and npm), opens a browser and a local callback port on first use, and stores OAuth tokens under ~/.mcp-auth. The package sends no telemetry."
 maintainer: synthentica
 tier: community
 category: tools
